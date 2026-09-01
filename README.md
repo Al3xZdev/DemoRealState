@@ -1,8 +1,8 @@
 # RealEstate AI Demo
 
-MVP funcional para demostración de producto de marketing inmobiliario con IA.
+Functional MVP for AI-powered real estate marketing product demonstration.
 
-## 🚀 Cómo Ejecutar
+## 🚀 How to run it
 
 ### 1. Backend
 ```bash
@@ -10,7 +10,7 @@ cd backend
 npm install
 npm start
 ```
-Backend correrá en: http://localhost:3001
+Backend will run: http://localhost:3001
 
 ### 2. Frontend
 ```bash
@@ -18,79 +18,79 @@ cd frontend
 npm install
 npm run dev
 ```
-Frontend correrá en: http://localhost:5173
+Frontend will run: http://localhost:5173
 
 ---
 
-## ✨ Funcionalidades
+## ✨Features
 
-### Flujo Completo:
-1. **Subir fotos** y datos de la propiedad
-2. **Generación IA simulada**:
-   - Descripción larga para portales inmobiliarios
-   - Descripción corta para redes
-   - 3 variaciones de copy (Instagram, Facebook, TikTok)
-   - Email marketing listo para enviar
-   - Hashtags optimizados
-3. **Scheduling automático**:
-   - Día 1: Fotos + Just Listed
-   - Día 3: Video/Reel
-   - Día 5: Open House
-   - Día 10: Price Update
-4. **Preview visual** de cómo se verá en:
-   - Instagram
-   - Facebook
-   - TikTok
-   - Twitter/X
-   - Portales inmobiliarios
-5. **Publicar** (simulado) directamente a redes
+### Complete Workflow:
+1. **Upload photos** and property details
+2. **Simulated AI Generation**:
+- Long description for real estate portals
+- Short description for social media
+- 3 copy variations (Instagram, Facebook, TikTok)
+- Email marketing ready to send
+- Optimized hashtags
+3. **Automatic Scheduling**:
+- Day 1: Photos + New Listing
+- Day 3: Video/Reel
+- Day 5: Open House
+- Day 10: Price Update
+4. **Visual Preview** of how it will look on:
+- Instagram
+- Facebook
+- TikTok
+- Twitter/X
+- Real Estate Portals
+5. **Publish** (simulated) directly to social media
 
 ---
 
-## 📁 Estructura del Proyecto
+## 📁 Project Structure
 
 ```
 DemoRealState/
 ├── backend/
 │   ├── routes/
-│   │   ├── properties.js   # Upload y gestión de propiedades
-│   │   ├── content.js      # Generación de contenido IA
-│   │   └── schedule.js     # Programación de publicaciones
+│   │   ├── properties.js   # Upload and property management
+│   │   ├── content.js      # AI content generation
+│   │   └── schedule.js     # Publication schedule
 │   ├── services/
-│   │   ├── contentGenerator.js  # Templates de contenido
-│   │   └── scheduler.js        # Lógica de scheduling
-│   ├── uploads/             # Imágenes subidas
+│   │   ├── contentGenerator.js  # Content templates
+│   │   └── scheduler.js        # Scheduling logic
+│   ├── uploads/             # Images uploaded
 │   └── server.js           # Entry point
 │
 └── frontend/
     ├── src/
     │   ├── components/
-    │   │   ├── PropertyForm.jsx     # Formulario de carga
-    │   │   ├── GeneratedContent.jsx # Contenido IA
-    │   │   ├── ScheduleTimeline.jsx # Timeline visual
-    │   │   └── SocialPreview.jsx     # Previews de redes
-    │   ├── App.jsx          # Componente principal
+    │   │   ├── PropertyForm.jsx     # upload form
+    │   │   ├── GeneratedContent.jsx # AI Content
+    │   │   ├── ScheduleTimeline.jsx # Visual timeline
+    │   │   └── SocialPreview.jsx     # Social Network previews
+    │   ├── App.jsx          # Main component
     │   └── main.jsx         # Entry point
     └── index.html
 ```
 
 ---
 
-## 🎯 Para tu Demo de Ventas
+## 🎯 For Your Sales Demo
 
-Durante la llamada, puedes mostrar:
+During the call, you can show:
 
-1. **El formulario** - cómo el agente carga fotos y datos en 30 segundos
-2. **La generación** - el "thinking" de la IA mientras crea todo el contenido
-3. **El contenido** - descripciones, copies, email marketing generados
-4. **El calendario** - timeline visual de publicaciones escalonadas
-5. **Los previews** - cómo se verá en cada red social
-6. **La publicación** - botón para "publicar ahora" y ver el estado cambiar
+1. **The Form** - how the agent uploads photos and data in 30 seconds
+2. **The Generation** - the AI's "thinking" process as it creates all the content
+3. **The Content** - generated descriptions, copy, and email marketing materials
+4. **The Calendar** - a visual timeline of staggered posts
+5. **The Previews** - how it will look on each social network
+6. **The Post** - a "post now" button and a preview of the status change
 
 ---
 
-## 🔧 Tecnologías
+## 🔧 Technologies
 
 - **Backend**: Node.js + Express
 - **Frontend**: React + Vite + Tailwind CSS
-- **APIs**: Simuladas (listo para conectar OpenAI/Claude cuando tengas keys)
+- **APIs**: Mocked (ready to connect OpenAI/Claude when you have the keys)
